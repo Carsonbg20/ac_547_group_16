@@ -8,7 +8,7 @@ To get started, open the mlb payroll notebook, select the .venv kernel, and foll
 
 Project Overview
 
-This project examines how much each MLB team spent on player salaries in each of the past ten seasons (2016-2025). [Add your research question, e.g., "Is a team's payroll rank associated with its regular-season wins?"]
+This project examines how much each MLB team spent on player salaries in each of the past ten seasons (2015-2026). [Add your research question, e.g., "Is a team's payroll rank associated with its regular-season wins?"]
 
 Datasets
 
