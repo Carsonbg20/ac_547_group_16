@@ -12,7 +12,7 @@ This project examines how much each MLB team spent on player salaries in each of
 
 Datasets
 
-The datasets used in this project are stored in this folder alongside the notebook, so the notebook loads them by filename (e.g., pd.read_csv('mlb_payrolls.csv')). Update the filenames below to match the files in your folder.
+The datasets used in this project are stored in this folder alongside the notebook, so the notebook loads them by filename (e.g., pd.read_csv('mlb_payrolls.csv')). 
 
 MLB Team Payrolls (MLB_Cash_Payroll_2015-2026_AllYears.xlsx)
 
