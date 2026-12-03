@@ -18,7 +18,7 @@ MLB Team Payrolls (MLB_Cash_Payroll_2015-2026_AllYears.xlsx)
 
 The payroll dataset contains one row per team per season, with the team's payroll in dollars for 2016-2025. [State which payroll definition is used: Opening Day, year-end, or Competitive Balance Tax payroll. Do not mix definitions across years.]
 
-Source: Cot's Baseball Contracts (hosted by Baseball Prospectus), https://legacy.baseballprospectus.com/compensation/cots/. Accessed [date].
+Source: Cot's Baseball Contracts (hosted by Baseball Prospectus), https://legacy.baseballprospectus.com/compensation/cots/. Accessed December 2, 2026.
 
 Team Results (MLB_World_Series_Winners_2015-2026.xlsx)
 
